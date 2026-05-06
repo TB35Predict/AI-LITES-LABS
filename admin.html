@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | AI ÉLITES LABS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero hero-small">
+    <nav class="nav">
+      <div class="brand">AI ÉLITES LABS</div>
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <h1>Page Admin</h1>
+      <p>Ajoutez les dashboards clients et connectez leurs agents IA.</p>
+    </div>
+  </header>
+
+  <main class="section">
+    <h2>Ajouter un dashboard client</h2>
+    <form id="dashboardForm" class="card form">
+      <label>Nom de l'entreprise
+        <input type="text" id="companyName" required placeholder="Ex: Plomberie Nordik" />
+      </label>
+      <label>Type d'agent IA
+        <input type="text" id="agentType" required placeholder="Ex: Agent support 24/7" />
+      </label>
+      <label>URL du dashboard
+        <input type="url" id="dashboardUrl" required placeholder="https://dashboard.client.com" />
+      </label>
+      <button type="submit" class="btn">Ajouter</button>
+    </form>
+
+    <h2>Dashboards enregistrés</h2>
+    <div id="dashboardList" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>Besoin d'aide ? <a href="mailto:rizzforge18@gmail.com">rizzforge18@gmail.com</a></p>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
